@@ -1,0 +1,21 @@
+{
+  "name": "dummy test rule",
+  "sortOrder": 0,
+  "isEnabled": true,
+  "combinator": "all",
+  "conditions": null,
+  "filter": {
+    "from": "test"
+  },
+  "search": "from:test",
+  "markRead": true,
+  "markFlagged": false,
+  "showNotification": false,
+  "redirectTo": null,
+  "fileIn": null,
+  "skipInbox": false,
+  "snoozeUntil": null,
+  "discard": false,
+  "markSpam": false,
+  "stop": false
+}
