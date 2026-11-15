@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/dvcrn/fastmail-sieve/curl"
+	"github.com/dvcrn/fastmail-rules-cli/curl"
 )
 
 func readInput(path string) ([]byte, error) {

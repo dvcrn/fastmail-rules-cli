@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/dvcrn/fastmail-sieve/jmap"
+	"github.com/dvcrn/fastmail-rules-cli/jmap"
 )
 
 func TestBuildMailboxPathMap(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/dvcrn/fastmail-sieve/jmap"
+	"github.com/dvcrn/fastmail-rules-cli/jmap"
 	"github.com/spf13/cobra"
 )
 

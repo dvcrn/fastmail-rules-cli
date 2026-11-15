@@ -1,4 +1,4 @@
-module github.com/dvcrn/fastmail-sieve
+module github.com/dvcrn/fastmail-rules-cli
 
 go 1.22
 
